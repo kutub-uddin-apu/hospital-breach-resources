@@ -39,6 +39,10 @@ See `data/README.md` for sources and file names.
   matching rule.
 - No detectable change in the business-associate share at the 2013 Omnibus Rule.
 
+![Share of hospitals with a breach report, by hospital type](results/figures/figure1_breach_rate_by_hospital_type.png)
+
+![Share of breaches with a business associate present, by quarter](results/figures/figure2_business_associate_share_by_quarter.png)
+
 All results are associations, not causal effects. See the limitations in the results report.
 
 ## How to run
@@ -63,6 +67,10 @@ src/                 analysis scripts, run in order by run_all.py
 results/tables/      output tables (CSV)
 results/figures/     output figures (PNG)
 ```
+
+## Related project
+
+[hhs-breach-severity](https://github.com/kutub-uddin-apu/hhs-breach-severity) uses the same 8,070 HHS breach reports to predict breach severity with imbalance-aware, explainable machine learning (SHAP).
 
 ## Author
 
