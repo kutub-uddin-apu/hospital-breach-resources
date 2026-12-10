@@ -1,0 +1,12 @@
+,,hospitals,with_breach,pct
+htype,Acute care,3094,298,9.6
+htype,Children's,94,21,22.3
+htype,Critical access (rural),1386,78,5.6
+htype,Federal (VA/DoD),164,11,6.7
+htype,Other,65,3,4.6
+htype,Psychiatric,632,13,2.1
+own,Federal,207,12,5.8
+own,For-profit,1144,47,4.1
+own,Non-profit,2952,269,9.1
+own,Other,17,2,11.8
+own,State/local government,1115,94,8.4
