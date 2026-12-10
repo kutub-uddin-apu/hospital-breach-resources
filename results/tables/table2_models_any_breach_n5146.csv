@@ -1,0 +1,8 @@
+,logit_odds_ratio,logit_odds_ratio,logit_odds_ratio,logit_odds_ratio,lpm_state_fe_pp,lpm_state_fe_pp,lpm_state_fe_pp,lpm_state_fe_pp
+,est,lo,hi,p,est,lo,hi,p
+htype[T.Critical access (rural)],0.471,0.341,0.65,0.0,-5.348,-7.476,-3.221,0.0
+htype[T.Psychiatric],0.409,0.209,0.8,0.009,-3.517,-5.689,-1.346,0.001
+htype[T.Children's],3.213,1.968,5.246,0.0,13.763,6.27,21.255,0.0
+own[T.For-profit],0.525,0.337,0.817,0.004,-3.048,-5.335,-0.76,0.009
+own[T.State/local government],1.248,0.939,1.658,0.127,2.2,0.099,4.301,0.04
+er,2.202,1.333,3.638,0.002,4.622,2.002,7.242,0.001
