@@ -1,0 +1,3 @@
+rule,breaches,hospitals,cah_pp,cah_lo,cah_hi,sev_pp,sev_lo,sev_hi,hack_pp,hack_lo,hack_hi
+main,549,424,-5.3,-7.5,-3.2,4.6,-7.5,16.8,16.3,7.9,24.8
+looser,701,528,-6.1,-8.0,-4.1,-0.6,-10.8,9.5,16.5,8.5,24.4
